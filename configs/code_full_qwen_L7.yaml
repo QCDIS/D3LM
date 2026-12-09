@@ -1,0 +1,7 @@
+# Code with ALL of Self-OSS-Instruct (~49.6k instructions after the validation share) instead of a 20k sample.
+# Same test set (HumanEval+ 164 + MBPP+ 378) and the same 500 validation instructions as code_qwen_L7.yaml;
+# separate folders, so the 20k data is untouched. 1500 steps at batch 32 = about one epoch of the full set.
+base: code_qwen_L7.yaml
+splits_dir: data/splits_full
+targets_dir: data/teacher_full
+train_size: 0                    # 0 = no limit: every instruction not in validation/test

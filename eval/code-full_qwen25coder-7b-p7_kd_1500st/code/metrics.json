@@ -1,0 +1,66 @@
+{
+  "model": "runs/code-full_qwen25coder-7b-p7_kd_1500st/best",
+  "precision": "bf16",
+  "n": 542,
+  "reference": "code_teacher",
+  "max_new_tokens": 512,
+  "generation_energy": {
+    "seconds": 151.64984352514148,
+    "mode": "counter",
+    "energy_j": 40154.79699999094,
+    "kwh": 0.011154110277775261
+  },
+  "pass": {
+    "mean": 0.11623616236162361,
+    "lo": 0.08856088560885608,
+    "hi": 0.14391143911439114,
+    "n": 542
+  },
+  "pass_humaneval": 0.08536585365853659,
+  "pass_mbpp": 0.12962962962962962,
+  "code_results": {
+    "no_code": 0.05350553505535055,
+    "pass": 0.11623616236162361,
+    "runtime_error": 0.22693726937269373,
+    "syntax_error": 0.11439114391143912,
+    "timeout": 0.007380073800738007,
+    "wrong_answer": 0.48154981549815495
+  },
+  "gold_chrf": {
+    "mean": 0.40832241753122744,
+    "lo": 0.3917157822545039,
+    "hi": 0.4243793226453788,
+    "n": 542
+  },
+  "gold_floor_shuffled": {
+    "chrf": 0.13541041287146782
+  },
+  "fid_pass_agreement": 0.35793357933579334,
+  "fid_chrf": {
+    "mean": 0.46552304908778996,
+    "lo": 0.44755476687425455,
+    "hi": 0.48248861874624804,
+    "n": 542
+  },
+  "fid_floor_shuffled": {
+    "chrf": 0.1995445418367163
+  },
+  "gold_ppl": {
+    "mean": 3.503648330317466
+  },
+  "gold_bpc": {
+    "mean": 0.5721126351638405
+  },
+  "fid_ppl": {
+    "mean": 1.9967568860485634
+  },
+  "fid_bpc": {
+    "mean": 0.28616663998405684
+  },
+  "failure": {
+    "empty_rate": 0.0,
+    "stop_rate": 0.8560885608856088,
+    "degenerate_rate": 0.08487084870848709,
+    "mean_new_tokens": 173.56273062730628
+  }
+}

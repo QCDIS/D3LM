@@ -6,7 +6,7 @@
 Problems are spread evenly over the test split (HumanEval+ first, then MBPP+). Slow: about 1-3 min per problem.
 """
 import os
-os.environ["CUDA_VISIBLE_DEVICES"] = ""          # CPU only, set before torch is imported
+os.environ["CUDA_VISIBLE_DEVICES"] = "GPU"          # CPU only, set before torch is imported
 
 import argparse
 import collections

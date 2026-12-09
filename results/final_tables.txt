@@ -1,0 +1,222 @@
+
+=== pubmedqa
+run                                                      acc      macro_f1    fid_rougeL       fid_ppl  best/steps  hours
+pubmedqa-full_gemma3-1b_sft_6500st                     0.737         0.519         0.505         1.682   6500/6500    6.8
+pubmedqa-full_llama31-8b-p14-p7_kd_6500st              0.716         0.495         0.458         1.990   6500/6500    7.8
+pubmedqa-full_llama31-8b-p14-p7_kdhid_6500st           0.719         0.497         0.464         1.972   6500/6500    7.9
+pubmedqa-full_llama31-8b-p14-p7_lowrank_6500st         0.715         0.494         0.459         1.995   6500/6500    7.8
+pubmedqa-full_llama31-8b-p14_ce_6500st                 0.727         0.506         0.480         1.899   6500/6500    9.3
+pubmedqa-full_llama31-8b-p7_kd_6500st                  0.661         0.445         0.428         2.175   6500/6500    7.8
+pubmedqa-full_llama31-8b-p7_kdhid_6500st               0.667         0.451         0.434         2.111   6500/6500    7.9
+pubmedqa-full_llama31-8b-p7_sft_6500st                 0.652         0.431         0.420         2.329   6500/6500    5.0
+pubmedqa-full_llama31-8b-p7_sftgold_6500st             0.626         0.418         0.301         7.207   6500/6500    4.9
+pubmedqa-full_llama32-1b_kd_6500st                     0.762         0.534         0.516         1.570   6500/6500    7.1
+pubmedqa-full_qwen25-1.5b_sft_6500st                   0.777         0.545         0.511         1.490   6500/6500    6.0
+pubmedqa-full_smollm2-1.7b_sft_6500st                  0.774         0.542         0.543         1.491   6500/6500    5.9
+pubmedqa_Llama-3.2-1B-Instruct_zs                      0.555         0.255         0.399         2.100           -      -
+pubmedqa_Qwen2.5-1.5B-Instruct_zs                      0.555         0.261         0.340         1.951           -      -
+pubmedqa_SmolLM2-1.7B-Instruct_zs                      0.556         0.271         0.383         2.434           -      -
+pubmedqa_gemma-3-1b-it_zs                              0.418         0.304         0.317         3.093           -      -
+pubmedqa_gemma3-1b_zs                                  0.418         0.304         0.317         3.093           -      -
+pubmedqa_llama31-8b_int8                               0.756         0.546         0.758         1.600           -      -
+pubmedqa_llama31-8b_nf4                                0.752         0.567         0.628         1.659           -      -
+pubmedqa_llama32-1b_zs                                 0.555         0.255         0.397         2.100           -      -
+pubmedqa_qwen25-1.5b_zs                                0.555         0.261         0.340         1.951           -      -
+pubmedqa_smollm2-1.7b_zs                               0.556         0.271         0.383         2.434           -      -
+teacher_chat                                           0.753         0.554             -             -           -      -
+
+=== climate
+run                                            fid_bertscore    fid_cosine    fid_rougeL       fid_ppl  best/steps  hours
+climate_gemma3-1b_sft_1500st                           0.909         0.854         0.412         1.656     300/800    0.8
+climate_gemma3-1b_zs                                   0.885         0.859         0.261         3.455           -      -
+climate_llama31-8b-p14-p7-l25_kd_1500st                0.922         0.893         0.451         1.991           -    0.6
+climate_llama31-8b-p14-p7-p5_kd_1500st                 0.921         0.889         0.448         2.064   1300/1500    1.4
+climate_llama31-8b-p14-p7_kd_1500st                    0.922         0.891         0.455         1.994   1400/1500    1.6
+climate_llama31-8b-p14-p7_kdhid_1500st                 0.923         0.895         0.455         1.960   1400/1500    1.6
+climate_llama31-8b-p14-p7_lowrank_1500st               0.922         0.891         0.450         2.005   1400/1500    1.6
+climate_llama31-8b-p14_ce_1500st                       0.911         0.874         0.387         2.288     300/800    0.9
+climate_llama31-8b-p7_hid_1500st                       0.870         0.818         0.250         3.601   1500/1500    1.6
+climate_llama31-8b-p7_kd_1500st                        0.919         0.886         0.438         2.117   1400/1500    1.6
+climate_llama31-8b-p7_kdhid_1500st                     0.920         0.889         0.444         2.059   1400/1500    1.6
+climate_llama31-8b-p7_kdrkl_1500st                     0.916         0.881         0.424         2.427   1500/1500    1.7
+climate_llama31-8b-p7_kdskl_1500st                     0.920         0.884         0.443         2.181   1500/1500    1.7
+climate_llama31-8b-p7_sft_1500st                       0.901         0.841         0.352         2.856     300/800    0.5
+climate_llama31-8b_int8                                0.946         0.944         0.598         1.298           -      -
+climate_llama31-8b_nf4                                 0.933         0.929         0.499         1.355           -      -
+climate_llama32-1b_kd_1500st                           0.928         0.918         0.478         1.441   1400/1500    1.5
+climate_llama32-1b_zs                                  0.909         0.896         0.362         1.749           -      -
+climate_qwen25-1.5b_sft_1500st                         0.922         0.910         0.417         1.575     300/800    0.6
+climate_qwen25-1.5b_zs                                 0.885         0.866         0.235         2.255           -      -
+climate_smollm2-1.7b_sft_1500st                        0.927         0.920         0.459         1.424     300/800    0.6
+climate_smollm2-1.7b_zs                                0.887         0.849         0.285         1.926           -      -
+climate_teacher                                            -             -             -             -           -      -
+
+=== code
+run                                                     pass pass_humaneva     pass_mbpp fid_pass_agre  best/steps  hours
+code-full_gemma3-1b_sft_1500st                         0.328         0.274         0.352         0.530   1500/1500    1.6
+code-full_qwen25-1.5b_kd_1500st                        0.485         0.445         0.503         0.649   1400/1500    1.9
+code-full_qwen25coder-1.5b_kd_1500st                   0.413         0.091         0.553         0.574   1500/1500    1.9
+code-full_qwen25coder-1.5b_sftgold_1500st              0.504         0.439         0.532         0.672   1500/1500    1.4
+code-full_qwen25coder-7b-p14-p7_kd_1500st              0.153         0.104         0.175         0.384   1500/1500    1.9
+code-full_qwen25coder-7b-p14-p7_kdhid_1500st           0.131         0.110         0.140         0.376   1500/1500    1.9
+code-full_qwen25coder-7b-p14-p7_lowrank_1500st         0.131         0.061         0.161         0.365   1500/1500    1.8
+code-full_qwen25coder-7b-p14_ce_1500st                 0.319         0.238         0.354         0.513   1500/1500    2.3
+code-full_qwen25coder-7b-p7_kd_1500st                  0.116         0.085         0.130         0.358   1400/1500    1.9
+code-full_qwen25coder-7b-p7_kdhid_1500st               0.065         0.098         0.050         0.317   1400/1500    1.9
+code-full_qwen25coder-7b-p7_sft_1500st                 0.103         0.091         0.108         0.330   1500/1500    1.3
+code-full_qwen25coder-7b-p7_sftgold_1500st             0.068         0.085         0.061         0.321   1500/1500    1.4
+code-full_smollm2-1.7b_sft_1500st                      0.426         0.299         0.481         0.616   1500/1500    1.4
+code_gemma3-1b_zs                                      0.500         0.402         0.542         0.646           -      -
+code_qwen25-1.5b_zs                                    0.476         0.488         0.471         0.640           -      -
+code_qwen25coder-1.5b_zs                               0.585         0.591         0.582         0.740           -      -
+code_qwen25coder-7b_int8                               0.747         0.841         0.706         0.978           -      -
+code_qwen25coder-7b_nf4                                0.755         0.860         0.709         0.937           -      -
+code_smollm2-1.7b_zs                                   0.399         0.293         0.444         0.589           -      -
+code_teacher                                           0.744         0.841         0.701             -           -      -
+
+=== pubmedqa (acc)
+run                                                          arch  quality  J/query  saving  once kWh            N*
+teacher_chat                                              teacher    0.753     91.6      0%      0.00             -
+pubmedqa-full_gemma3-1b_sft_6500st                      gemma3-1b    0.737     18.4     80%      2.29       112,797
+pubmedqa-full_llama31-8b-p14-p7_kd_6500st                      p7    0.716     21.9     76%      6.23       321,610
+pubmedqa-full_llama31-8b-p14-p7_kdhid_6500st                   p7    0.719     21.9     76%      6.26       323,548
+pubmedqa-full_llama31-8b-p14-p7_lowrank_6500st                 p7    0.715     21.9     76%      6.23       321,596
+pubmedqa-full_llama31-8b-p14_ce_6500st                        p14    0.727     41.2     55%      3.74       267,878
+pubmedqa-full_llama31-8b-p7_kd_6500st                          p7    0.661     21.9     76%      3.32       171,480
+pubmedqa-full_llama31-8b-p7_kdhid_6500st                       p7    0.667     21.9     76%      3.36       173,442
+pubmedqa-full_llama31-8b-p7_sft_6500st                         p7    0.652     21.9     76%      2.39       123,455
+pubmedqa-full_llama31-8b-p7_sftgold_6500st                     p7    0.626     21.9     76%      1.54        79,355
+pubmedqa-full_llama32-1b_kd_6500st                     llama32-1b    0.762     19.5     79%      2.99       149,496
+pubmedqa-full_qwen25-1.5b_sft_6500st                  qwen25-1.5b    0.777     25.2     72%      2.48       134,900
+pubmedqa-full_smollm2-1.7b_sft_6500st                smollm2-1.7b    0.774     28.8     69%      2.58       147,947
+pubmedqa_Llama-3.2-1B-Instruct_zs                      llama32-1b    0.555     19.5     79%      0.00             0
+pubmedqa_Qwen2.5-1.5B-Instruct_zs                     qwen25-1.5b    0.555     25.2     72%      0.00             0
+pubmedqa_SmolLM2-1.7B-Instruct_zs                    smollm2-1.7b    0.556     28.8     69%      0.00             0
+pubmedqa_gemma-3-1b-it_zs                               gemma3-1b    0.418     18.4     80%      0.00             0
+pubmedqa_gemma3-1b_zs                                   gemma3-1b    0.418     18.4     80%      0.00             0
+pubmedqa_llama31-8b_int8                             teacher_int8    0.756    120.3    -31%      0.00         never
+pubmedqa_llama31-8b_nf4                               teacher_nf4    0.752     98.5     -8%      0.00         never
+pubmedqa_llama32-1b_zs                                 llama32-1b    0.555     19.5     79%      0.00             0
+pubmedqa_qwen25-1.5b_zs                               qwen25-1.5b    0.555     25.2     72%      0.00             0
+pubmedqa_smollm2-1.7b_zs                             smollm2-1.7b    0.556     28.8     69%      0.00             0
+
+=== climate (fid_bertscore)
+run                                                          arch  quality  J/query  saving  once kWh            N*
+climate_teacher                                           teacher    1.000    144.1      0%      0.00             -
+climate_gemma3-1b_sft_1500st                            gemma3-1b    0.909     44.9     69%      0.18         6,694
+climate_gemma3-1b_zs                                    gemma3-1b    0.885     44.9     69%      0.00             0
+climate_llama31-8b-p14-p7-l25_kd_1500st                        p7    0.922     37.0     74%         -             ?
+climate_llama31-8b-p14-p7-p5_kd_1500st                         p5    0.921     28.6     80%      1.17        36,396
+climate_llama31-8b-p14-p7_kd_1500st                            p7    0.922     37.0     74%      0.78        26,084
+climate_llama31-8b-p14-p7_kdhid_1500st                         p7    0.923     37.0     74%      0.78        26,102
+climate_llama31-8b-p14-p7_lowrank_1500st                       p7    0.922     37.0     74%      0.77        25,776
+climate_llama31-8b-p14_ce_1500st                              p14    0.911     66.8     54%      0.31        14,578
+climate_llama31-8b-p7_hid_1500st                               p7    0.870     37.0     74%      0.48        15,978
+climate_llama31-8b-p7_kd_1500st                                p7    0.919     37.0     74%      0.49        16,548
+climate_llama31-8b-p7_kdhid_1500st                             p7    0.920     37.0     74%      0.50        16,728
+climate_llama31-8b-p7_kdrkl_1500st                             p7    0.916     37.0     74%      0.50        16,781
+climate_llama31-8b-p7_kdskl_1500st                             p7    0.920     37.0     74%      0.51        17,034
+climate_llama31-8b-p7_sft_1500st                               p7    0.901     37.0     74%      0.18         6,195
+climate_llama31-8b_int8                              teacher_int8    0.946    225.0    -56%      0.00         never
+climate_llama31-8b_nf4                                teacher_nf4    0.933    160.7    -12%      0.00         never
+climate_llama32-1b_kd_1500st                           llama32-1b    0.928     33.2     77%      0.43        13,984
+climate_llama32-1b_zs                                  llama32-1b    0.909     33.2     77%      0.00             0
+climate_qwen25-1.5b_sft_1500st                        qwen25-1.5b    0.922     47.0     67%      0.19         7,212
+climate_qwen25-1.5b_zs                                qwen25-1.5b    0.885     47.0     67%      0.00             0
+climate_smollm2-1.7b_sft_1500st                      smollm2-1.7b    0.927     44.6     69%      0.20         7,166
+climate_smollm2-1.7b_zs                              smollm2-1.7b    0.887     44.6     69%      0.00             0
+
+=== code (pass)
+run                                                          arch  quality  J/query  saving  once kWh            N*
+code_teacher                                              teacher    0.744    240.1      0%      0.00             -
+code-full_gemma3-1b_sft_1500st                          gemma3-1b    0.328     63.9     73%      0.50        10,269
+code-full_qwen25-1.5b_kd_1500st                       qwen25-1.5b    0.485     82.5     66%      0.70        15,934
+code-full_qwen25coder-1.5b_kd_1500st             qwen25coder-1.5b    0.413     82.4     66%      0.70        15,915
+code-full_qwen25coder-1.5b_sftgold_1500st        qwen25coder-1.5b    0.504     82.4     66%      0.35         8,101
+code-full_qwen25coder-7b-p14-p7_kd_1500st                      p7    0.153     68.0     72%      1.36        28,522
+code-full_qwen25coder-7b-p14-p7_kdhid_1500st                   p7    0.131     68.0     72%      1.37        28,735
+code-full_qwen25coder-7b-p14-p7_lowrank_1500st                 p7    0.131     68.0     72%      1.35        28,323
+code-full_qwen25coder-7b-p14_ce_1500st                        p14    0.319    123.7     48%      0.82        25,410
+code-full_qwen25coder-7b-p7_kd_1500st                          p7    0.116     68.0     72%      0.71        14,938
+code-full_qwen25coder-7b-p7_kdhid_1500st                       p7    0.065     68.0     72%      0.72        15,098
+code-full_qwen25coder-7b-p7_sft_1500st                         p7    0.103     68.0     72%      0.53        11,015
+code-full_qwen25coder-7b-p7_sftgold_1500st                     p7    0.068     68.0     72%      0.37         7,806
+code-full_smollm2-1.7b_sft_1500st                    smollm2-1.7b    0.426     93.2     61%      0.55        13,396
+code_gemma3-1b_zs                                       gemma3-1b    0.500     63.9     73%      0.00             0
+code_qwen25-1.5b_zs                                   qwen25-1.5b    0.476     82.5     66%      0.00             0
+code_qwen25coder-1.5b_zs                         qwen25coder-1.5b    0.585     82.4     66%      0.00             0
+code_qwen25coder-7b_int8                             teacher_int8    0.747    356.1    -48%      0.00         never
+code_qwen25coder-7b_nf4                               teacher_nf4    0.755    260.2     -8%      0.00         never
+code_smollm2-1.7b_zs                                 smollm2-1.7b    0.399     93.2     61%      0.00             0
+
+wrote results/energy_table.csv
+missing:
+  runs/climate_llama31-8b-p14-p7-l25_kd_1500st/summary.json
+
+=== pubmedqa
+model                   Lat (s)     T/s  Corp T/s  Mem GB  E/Q (J) E/Tok (J)
+Teacher, BF16              3.15    40.7       421   15.08     91.6     0.715
+Teacher, INT8             13.62     9.4       192    8.62    120.3     0.940
+Teacher, NF4               3.52    36.3       413    5.84     98.5     0.769
+Pruned, 14 layers          1.54    83.1       919    7.74     41.2     0.322
+Pruned, 7 layers           0.92   139.4      1700    4.88     21.9     0.171
+Llama-3.2-1B               1.31    97.9      1916    2.36     19.5     0.152
+Qwen2.5-1.5B               2.36    54.3      1325    2.93     25.2     0.197
+SmolLM2-1.7B               1.85    69.3      1172    3.32     28.8     0.225
+Gemma-3-1B                 3.25    39.3      1053    1.91     18.4     0.144
+LaTeX rows:
+\quad Teacher, BF16 & 3.15 & 40.7 & 421 & 15.08 & 91.6 & 0.715 \\
+\quad Teacher, INT8 & 13.62 & 9.4 & 192 & 8.62 & 120.3 & 0.940 \\
+\quad Teacher, NF4 & 3.52 & 36.3 & 413 & 5.84 & 98.5 & 0.769 \\
+\quad Pruned, 14 layers & 1.54 & 83.1 & 919 & 7.74 & 41.2 & 0.322 \\
+\quad Pruned, 7 layers & 0.92 & 139.4 & 1700 & 4.88 & 21.9 & 0.171 \\
+\quad Llama-3.2-1B & 1.31 & 97.9 & 1916 & 2.36 & 19.5 & 0.152 \\
+\quad Qwen2.5-1.5B & 2.36 & 54.3 & 1325 & 2.93 & 25.2 & 0.197 \\
+\quad SmolLM2-1.7B & 1.85 & 69.3 & 1172 & 3.32 & 28.8 & 0.225 \\
+\quad Gemma-3-1B & 3.25 & 39.3 & 1053 & 1.91 & 18.4 & 0.144 \\
+
+=== climate
+model                   Lat (s)     T/s  Corp T/s  Mem GB  E/Q (J) E/Tok (J)
+Teacher, BF16              9.38    40.9       777   15.02    144.1     0.375
+Teacher, INT8             40.37     9.5       238    8.52    225.0     0.586
+Teacher, NF4              10.70    35.9       742    5.74    160.7     0.419
+Pruned, 14 layers          4.60    83.5      1639    7.68     66.8     0.174
+Pruned, 7 layers           2.74   140.1      2871    4.82     37.0     0.096
+Pruned, 5 layers           2.21   173.6      3669    4.01     28.6     0.074
+Llama-3.2-1B               3.95    97.3      2516    2.33     33.2     0.087
+Qwen2.5-1.5B               7.04    54.5      1519    2.90     47.0     0.123
+SmolLM2-1.7B               5.43    70.8      1896    3.27     44.6     0.116
+Gemma-3-1B                 9.88    38.9      1112    1.89     44.9     0.117
+LaTeX rows:
+\quad Teacher, BF16 & 9.38 & 40.9 & 777 & 15.02 & 144.1 & 0.375 \\
+\quad Teacher, INT8 & 40.37 & 9.5 & 238 & 8.52 & 225.0 & 0.586 \\
+\quad Teacher, NF4 & 10.70 & 35.9 & 742 & 5.74 & 160.7 & 0.419 \\
+\quad Pruned, 14 layers & 4.60 & 83.5 & 1639 & 7.68 & 66.8 & 0.174 \\
+\quad Pruned, 7 layers & 2.74 & 140.1 & 2871 & 4.82 & 37.0 & 0.096 \\
+\quad Pruned, 5 layers & 2.21 & 173.6 & 3669 & 4.01 & 28.6 & 0.074 \\
+\quad Llama-3.2-1B & 3.95 & 97.3 & 2516 & 2.33 & 33.2 & 0.087 \\
+\quad Qwen2.5-1.5B & 7.04 & 54.5 & 1519 & 2.90 & 47.0 & 0.123 \\
+\quad SmolLM2-1.7B & 5.43 & 70.8 & 1896 & 3.27 & 44.6 & 0.116 \\
+\quad Gemma-3-1B & 9.88 & 38.9 & 1112 & 1.89 & 44.9 & 0.117 \\
+
+=== code
+model                   Lat (s)     T/s  Corp T/s  Mem GB  E/Q (J) E/Tok (J)
+Teacher, BF16             11.77    43.5       636   14.24    240.1     0.469
+Teacher, INT8             55.72     9.2       223    8.30    356.1     0.695
+Teacher, NF4              12.77    40.1       606    5.61    260.2     0.508
+Pruned, 14 layers          6.50    78.8      1205    8.14    123.7     0.242
+Pruned, 7 layers           3.86   132.8      2178    5.10     68.0     0.133
+Qwen2.5-Coder-1.5B         9.30    55.1      1502    2.91     82.4     0.161
+Qwen2.5-1.5B               9.26    55.3      1509    2.91     82.5     0.161
+SmolLM2-1.7B               7.34    69.8      1400    3.33     93.2     0.182
+Gemma-3-1B                13.02    39.3      1092    1.89     63.9     0.125
+LaTeX rows:
+\quad Teacher, BF16 & 11.77 & 43.5 & 636 & 14.24 & 240.1 & 0.469 \\
+\quad Teacher, INT8 & 55.72 & 9.2 & 223 & 8.30 & 356.1 & 0.695 \\
+\quad Teacher, NF4 & 12.77 & 40.1 & 606 & 5.61 & 260.2 & 0.508 \\
+\quad Pruned, 14 layers & 6.50 & 78.8 & 1205 & 8.14 & 123.7 & 0.242 \\
+\quad Pruned, 7 layers & 3.86 & 132.8 & 2178 & 5.10 & 68.0 & 0.133 \\
+\quad Qwen2.5-Coder-1.5B & 9.30 & 55.1 & 1502 & 2.91 & 82.4 & 0.161 \\
+\quad Qwen2.5-1.5B & 9.26 & 55.3 & 1509 & 2.91 & 82.5 & 0.161 \\
+\quad SmolLM2-1.7B & 7.34 & 69.8 & 1400 & 3.33 & 93.2 & 0.182 \\
+\quad Gemma-3-1B & 13.02 & 39.3 & 1092 & 1.89 & 63.9 & 0.125 \\

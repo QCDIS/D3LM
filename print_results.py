@@ -2,7 +2,7 @@
 
     python print_results.py              # all datasets
     python print_results.py climate      # one dataset
-    python print_results.py --all        # also the superseded 20k-data PubMedQA runs (pubmedqa_*_1500st/_3000st)
+    python print_results.py --all        # also the superseded 20k-data runs (pubmedqa_*, code_* trained on a 20k sample)
 """
 import glob
 import json
@@ -21,10 +21,10 @@ for ds in [a for a in sys.argv[1:] if a != "--all"] or KEYS:
     print(f"{'run':46}" + "".join(f"{k[:13]:>14}" for k in keys) + f"{'best/steps':>12}{'hours':>7}")
     for f in sorted(glob.glob(f"eval/*/{ds}/metrics.json")):
         run = f.split("/")[1]
-        if not (run == TEACHER[ds] or run.endswith(("_1500st", "_6500st", "_zs", "_int8", "_nf4"))):
+        if not (run == TEACHER[ds] or run.endswith(("_1500st", "_6500st", "_zs", "_int8", "_nf4", "_awq"))):
             continue
-        if ds == "pubmedqa" and run.startswith("pubmedqa_") and run.endswith("st") and not show_all:
-            continue      # trained on the 20k subset: superseded by the full-data runs (pubmedqa-full_*)
+        if ds in ("pubmedqa", "code") and run.startswith(ds + "_") and run.endswith("st") and not show_all:
+            continue      # trained on the 20k subset: superseded by the full-data runs (<dataset>-full_*)
         m = json.load(open(f))
         g = lambda k: m[k]["mean"] if isinstance(m.get(k), dict) else m.get(k, float("nan"))
         st, h = "-", float("nan")

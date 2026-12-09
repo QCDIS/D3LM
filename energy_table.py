@@ -2,7 +2,7 @@
 
     python energy_table.py                 # all 3 datasets
     python energy_table.py climate         # one dataset
-    python energy_table.py --all           # also the superseded 20k-data PubMedQA runs
+    python energy_table.py --all           # also the superseded 20k-data runs (PubMedQA, code)
 
 Per model:
   quality    acc (PubMedQA), BERTScore vs. the teacher (climate), pass@1 (code)
@@ -26,7 +26,8 @@ DATASETS = {   # dataset: metric, teacher eval run, teacher-answers manifest per
     "pubmedqa": ("acc", "teacher_chat", {"pubmedqa-full": "data/teacher_full/llama31-8b-it-chat/manifest.json",
                                           "pubmedqa": "data/teacher/llama31-8b-it-chat/manifest.json"}),
     "climate": ("fid_bertscore", "climate_teacher", {"climate": "data/teacher/llama31-8b-it-chat/manifest.json"}),
-    "code": ("pass", "code_teacher", {"code": "data/teacher/qwen25-coder-7b-it-chat/manifest.json"}),
+    "code": ("pass", "code_teacher", {"code-full": "data/teacher_full/qwen25-coder-7b-it-chat/manifest.json",
+                                      "code": "data/teacher/qwen25-coder-7b-it-chat/manifest.json"}),
 }
 TEACHERS = ("llama31-8b", "qwen25coder-7b")
 SMALL = {"llama32-1b": "llama32-1b", "Llama-3.2-1B-Instruct": "llama32-1b", "qwen25coder-1.5b": "qwen25coder-1.5b",
@@ -53,7 +54,7 @@ def j_per_query(ds, arch):
 def parse(run):
     """-> (architecture, training runs of all stages, trained on the teacher's answers?) or None if not a model row."""
     prefix, model, rest = (run.split("_", 2) + ["", ""])[:3]
-    if rest in ("int8", "nf4"):
+    if rest in ("int8", "nf4", "awq"):
         return f"teacher_{rest}", [], False
     if rest == "zs":
         return SMALL.get(model), [], False
@@ -81,8 +82,8 @@ def rows_for(ds, show_all):
         m = load(f"eval/{run}/{ds}/metrics.json") if os.path.exists(f"eval/{run}/{ds}") or run == teacher_run else None
         if m is None:
             continue
-        if ds == "pubmedqa" and run.startswith("pubmedqa_") and run.endswith("st") and not show_all:
-            continue                                 # 20k subset, superseded by pubmedqa-full_*
+        if ds in ("pubmedqa", "code") and run.startswith(ds + "_") and run.endswith("st") and not show_all:
+            continue                                 # 20k subset, superseded by <dataset>-full_*
         p = ("teacher", [], False) if run == teacher_run else parse(run)
         if p is None or p[0] is None:
             continue
